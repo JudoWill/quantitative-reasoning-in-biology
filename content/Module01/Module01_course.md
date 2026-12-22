@@ -32,7 +32,7 @@ I have organized the pages into the same general structure:
 
 This course runs a Wed->Tue instructional week.
 I expect that you will start working on the Week's material on Wednesday to turn in the assignments by Tuesday.
-All assignments are marked with a Due Date in BBLearn for 11:59 PM on the Tuesday of each week.
+All assignments are marked with a Due Date in Canvas for 11:59 PM on the Tuesday of each week.
 Assignments turned in after the due date will receive an automatic reduction of 10% per week.
 
 The *Learning Activities* section contains the various assignments you will complete to learn the key terms, concepts, methods, etc. related to biomedical statistics and how to apply them in your current or future work. 
@@ -100,7 +100,7 @@ By following along with the video, you'll learn how to:
  - Create text using Markdown.
  - Execute code cells.
  - Check your answers with the `Otter` grading system.
- - Submit assignments to BBLearn.
+ - Submit assignments to Canvas.
 
 Google Colab is widely used by researchers around the world and is an important tool to have in your data analysis toolkit.
 After completing this learning activity, you'll have a strong foundation in using Google Colab and be well on your way to using it to tackle real-world data problems.

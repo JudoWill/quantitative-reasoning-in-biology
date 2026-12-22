@@ -2,6 +2,14 @@
 
 This page notes all of the major changes introduced since the initial launch of this book.
 
+- 2026-12-22 - **Fall 2026 rollover fixes:**
+  - Module 9 lab Q2: the key for years seropositive is now `yes` (p ≈ 1e-40), and the prompt states the p < 0.01 threshold. Q3 asks which variables were significant for one domain, both, or neither, and says a blank answer scores 0. The Q3 solution table now marks years seropositive as significant for both domains.
+  - Module 5 lab Q3: checked variables describe `q3_cross_cor` as the correlation DataFrame and `q3_top5` as a Series. The hint matches the solution (drop BMI, sort by signed correlation).
+  - Module 6 lab Q5: asks separately whether cocaine use shifts the level of `mcp1` (`q5_infection_length_cocaine_level`, new) and whether it changes the rate of increase with infection length (`q5_infection_length_cocaine_slope`). Fixed the plot variable name (`q5_plot`), removed a duplicate points table, and rewrote the hint as questions.
+  - Module 8 lab: Q1 states the `Z < -1` rule and asks for the domain column name. Q3 requires both the qqplot and the `pg.normality` table. Fixed the Q2 therapy answer showing in the student notebook and the garbled Q4 covariate list.
+  - Modules 11 and 12 labs: each question now ends in a required written conclusion. Module 12 asks for n and the observational unit.
+  - Module 12 walkthrough and lab: the load cell prints people per group rather than minute rows per group.
+  - Submission instructions now say Canvas instead of BBLearn (Module 1 and all labs except Module 4). Every lab's Submission cell says to upload the lab, not the walkthrough, and reminds students that hidden tests exist.
 - 2026-11-11 - **Module 12:** Dataset page now states the study's lower-activity and larger weekend-gap report, and asks whether this table shows a group difference and a weekday-versus-weekend difference, with the person as the unit. The lab asks students to explore the other score columns. The walkthrough question and the Part 4 Module 12 example match that question.
 - 2026-11-10 - **Part 4 opener:** `part4/ai_programming_styles.md` now opens with a short argument on AI coding skill and paired productivity, cited through `content/references.bib`. The repository-issue claim cites SWE-bench-Live rather than the frozen 2024 SWE-bench score. A later paragraph adds the public-health trial, the non-programmer verification study, and the analyst verification study.
 - 2026-11-09 - **Modules 11 and 12 (AI-assisted analysis):**
