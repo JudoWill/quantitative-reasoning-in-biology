@@ -31,7 +31,7 @@ A [Snakemake](https://snakemake.readthedocs.io/en/stable/) is pipeline is then u
  - `styles/` - A set of `vale` styles to enforce a writing style.
  - `workflow` - A `snakemake` pipeline that manages all of the commands that run Otter and Jupyter Book.
  - `_book/` - Build directories for each of the jupyter books. 
- - `_bblearn/` - A directory of files to upload to BBLearn for student use. Files in here should not be edited.
+ - `_workfiles/` - Generated student notebooks, solutions, and zip files. Files in here should not be edited.
  
 ## Usage
 
@@ -79,7 +79,7 @@ make all
 Indvidual parts can be made with:
 
 ```bash
-make books
+make book
 make uploads
 ```
 

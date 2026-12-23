@@ -1,22 +1,24 @@
+import os
+
 include: "utils.py"
 include: "rules.smk"
 
 MODULES = get_all_modules()
 print(MODULES)
 
-rule build_bblearn_uploads:
+def student_upload_files():
+    files = []
+    for module in MODULES:
+        files.append(f'_workfiles/{module}/{module}_files.zip')
+        for activity in ('walkthrough', 'lab'):
+            files.append(f'_workfiles/{module}/{module}_{activity}.ipynb')
+            files.append(f'_workfiles/{module}/{module}_{activity}_SOLUTION.ipynb')
+    return files
+
+rule build_student_uploads:
     input:
-        expand('_bblearn/{module}/{module}_{suffix}',
-               module=MODULES,
-               suffix=['files.zip',
-                       'walkthrough.ipynb',
-                       'walkthrough_SOLUTION.ipynb',
-                       'lab.ipynb',
-                       'lab_SOLUTION.ipynb'
-                       ])        
-        
+        student_upload_files()
+
 rule build_all_books:
     input:
-        '_book/book/',
-        '_bblearn/website/'
-    
+        '_book/book/'

@@ -4,7 +4,7 @@
 - [x] Can the Zip files be hosted on github? _Yes_
 - [x] Can we use Open-in-Colab buttons? https://jupyterbook.org/en/stable/interactive/launchbuttons.html#add-a-launch-on-google-colab-button
   - In the book? _Yes_
-  - In BBLearn? _Yes_
+  - On Canvas pages? _Yes_
 - [x] Make a small pip package that brings in helper functions?
   - Get Zips from static hosting and unpack? _Yes_
   - Ensure deps are installed? _Yes_
@@ -18,13 +18,12 @@
 ## Repo
 
 Things to do in the Repo:
-- [] Properly bring all of the BBLearn Project material into project/
 - [] Add dataset ideas
 - [x] Add description of Synthetic Data
 - [] Make module 4 (pivot table stuff) easier. A lot of people got lost.
 - [] Back propogate the hints started on ~Module 5 to the earlier ones.
 
-## BBLearn
+## Canvas
 
 - Improve Project 1
   - [x] link to the info about synthetic data

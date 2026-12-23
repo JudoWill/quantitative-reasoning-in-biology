@@ -4,9 +4,8 @@ import glob as pyglob
 
 
 def get_all_modules():
-    
-    content_dirs = glob_wildcards('content/{module}/{mod}_course.md')
-    return [d for d in content_dirs.module]
+    content_dirs = glob_wildcards('content/{module}/{mod}_book.md')
+    return [d for d in content_dirs.module if d.startswith('Module')]
 
 
 def infer_extension(value):
@@ -61,5 +60,3 @@ def search_files_in_yaml(yaml_content):
         return found_files, not_found_files
 
     return recurse_structure(yaml_content)
-
-

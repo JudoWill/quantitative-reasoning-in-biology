@@ -17,56 +17,52 @@ parts:
     - file: content/Module02/Module02_book
       sections:
       - file: content/Module02/dilution_calculations
-      - file: _bblearn/Module02/Module02_walkthrough_SOLUTION
-      - file: _bblearn/Module02/Module02_lab
+      - file: _workfiles/Module02/Module02_walkthrough_SOLUTION
+      - file: _workfiles/Module02/Module02_lab
     
     - file: content/Module03/Module03_book
       sections:
       - file: content/Module03/spreadsheet_organization
-      - file: _bblearn/Module03/Module03_walkthrough_SOLUTION
-      - file: _bblearn/Module03/Module03_lab
+      - file: _workfiles/Module03/Module03_walkthrough_SOLUTION
+      - file: _workfiles/Module03/Module03_lab
       
   - caption: "Part 2 : Descriptive Statistics"
     chapters:
     - file: content/Module04/Module04_book
-      sections:
-      - file: _bblearn/Module04/Module04_walkthrough_SOLUTION
-      - file: content/Module04/reshaping_data
-      - file: _bblearn/Module04/Module04_lab
       
     - file: content/Module05/Module05_book
       sections:
-      - file: _bblearn/Module05/Module05_walkthrough_SOLUTION
-      - file: _bblearn/Module05/Module05_lab
+      - file: _workfiles/Module05/Module05_walkthrough_SOLUTION
+      - file: _workfiles/Module05/Module05_lab
       
     - file: content/Module06/Module06_book
       sections:
       - file: content/Module06/grammar_of_graphics
-      - file: _bblearn/Module06/Module06_walkthrough_SOLUTION
-      - file: _bblearn/Module06/Module06_lab
+      - file: _workfiles/Module06/Module06_walkthrough_SOLUTION
+      - file: _workfiles/Module06/Module06_lab
       
     - file: content/Module07/Module07_book
       sections:
       #- file: content/Module07/common_biological_distributions
-      - file: _bblearn/Module07/Module07_walkthrough_SOLUTION
-      - file: _bblearn/Module07/Module07_lab
+      - file: _workfiles/Module07/Module07_walkthrough_SOLUTION
+      - file: _workfiles/Module07/Module07_lab
 
   - caption: "Part 3 : Inferential Statistics"
     chapters:
     - file: content/Module08/Module08_book
       sections:
-      - file: _bblearn/Module08/Module08_walkthrough_SOLUTION
-      - file: _bblearn/Module08/Module08_lab
+      - file: _workfiles/Module08/Module08_walkthrough_SOLUTION
+      - file: _workfiles/Module08/Module08_lab
       
     - file: content/Module09/Module09_book
       sections:
-      - file: _bblearn/Module09/Module09_walkthrough_SOLUTION
-      - file: _bblearn/Module09/Module09_lab
+      - file: _workfiles/Module09/Module09_walkthrough_SOLUTION
+      - file: _workfiles/Module09/Module09_lab
       
     - file: content/Module10/Module10_book
       sections:
-      - file: _bblearn/Module10/Module10_walkthrough_SOLUTION
-      - file: _bblearn/Module10/Module10_lab
+      - file: _workfiles/Module10/Module10_walkthrough_SOLUTION
+      - file: _workfiles/Module10/Module10_lab
 
   - caption: "Part 4 : AI-assisted analysis"
     chapters:
@@ -103,5 +99,10 @@ parts:
     - file: content/misc/course_info
     - file: content/misc/author_bio
     - file: content/misc/works_cited
+    - file: content/archive/Module04_fall2026/Module04_book
+      sections:
+      - file: content/archive/Module04_fall2026/Module04_walkthrough_SOLUTION
+      - file: content/archive/Module04_fall2026/reshaping_data
+      - file: content/archive/Module04_fall2026/Module04_lab
       
       
